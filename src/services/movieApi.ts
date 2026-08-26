@@ -2,7 +2,7 @@ import axios from "axios";
 import type { MoviesResponse } from "../types/movie";
 
 const API_URL =
-  import.meta.env.VITE_API_URL || "http://localhost:5086";
+  import.meta.env.VITE_API_URL || "https://movie-store-api-u6z2.onrender.com";
 
 export interface MovieQuery {
   seed: number;
