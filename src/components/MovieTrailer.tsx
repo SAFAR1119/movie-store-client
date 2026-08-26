@@ -59,15 +59,7 @@ function MovieTrailer({ movie }: MovieTrailerProps) {
 
   const currentScene =
     scenes[currentSceneIndex];
-
-  const localFrame =
-    frame % FRAMES_PER_SCENE;
-
-  /*
-   * Deterministic visual values.
-   * The same movie/seed always produces
-   * the same visual style.
-   */
+    
   const visual = useMemo(() => {
     const value =
       Math.abs(seed) % 360;
